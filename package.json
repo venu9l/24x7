@@ -1,0 +1,45 @@
+{
+    "name": "24x7",
+    "version": "1.0.0",
+    "description": "A production-ready date/time library for JavaScript with first-class intervals, business-aware date math, timezone support, and deterministic time control",
+    "type": "module",
+    "main": "src/index.js",
+    "exports": {
+        ".": {
+            "import": "./src/index.js",
+            "require": "./src/index.js"
+        }
+    },
+    "files": [
+        "src/",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "test": "node test/index.js"
+    },
+    "keywords": [
+        "date",
+        "time",
+        "datetime",
+        "timezone",
+        "calendar",
+        "interval",
+        "range",
+        "business-days",
+        "immutable",
+        "utc",
+        "iana-timezone",
+        "testing",
+        "date-ranges"
+    ],
+    "author": "Venkatesh Gandham",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/venu9l/24x7.git"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}

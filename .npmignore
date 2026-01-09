@@ -1,0 +1,32 @@
+# Development files
+examples/
+*.test.js
+*.spec.js
+test/
+tests/
+__tests__/
+test-utils.js
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation (keep README.md for npm)
+docs/
+
+# Build artifacts (if any)
+dist/
+build/
+*.log
+
